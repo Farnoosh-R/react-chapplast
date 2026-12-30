@@ -1,7 +1,6 @@
 import Button from "../../../../components/shared/Button";
 import factory5 from "../../assets/images/factory5.jpg";
 import product3 from "../../assets/images/product3.jpg";
-import factory2 from "../../assets/images/product2.jpg";
 import { LuBadgeCheck, LuShieldCheck } from "react-icons/lu";
 import { FaStar } from "react-icons/fa";
 
